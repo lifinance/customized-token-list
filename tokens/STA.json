@@ -38,5 +38,77 @@
     "symbol": "LBTC",
     "decimals": 8,
     "logoURI": "https://static.debank.com/image/eth_token/logo_url/0x8236a87084f8b84306f72007f36f2618a5634494/e63f839c2285bae18b83e42853bc0cf2.png"
+  },
+  {
+    "chainId": 988,
+    "address": "0x28F1f38a9F7dB1f769A71aF0a13E8BACe2ab0E9f",
+    "name": "PayPal USD",
+    "symbol": "PYUSD",
+    "decimals": 6,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788"
+  },
+  {
+    "chainId": 988,
+    "address": "0x99aF3EeA856556646C98c8B9b2548Fe815240750",
+    "name": "PYUSD0",
+    "symbol": "PYUSD0",
+    "decimals": 6,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/102172280/large/pyusd.png?1772598646"
+  },
+  {
+    "chainId": 988,
+    "address": "0x985FB0821Eef0056ec26DD8b33dC61b9415B7F4b",
+    "name": "ChainLink Token",
+    "symbol": "LINK",
+    "decimals": 18,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405"
+  },
+  {
+    "chainId": 988,
+    "address": "0x60a08269e5f3406d8fd7892567d53188C7F75009",
+    "name": "Wrapped eETH",
+    "symbol": "weETH",
+    "decimals": 18,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/33033/large/weETH.png?1701438396"
+  },
+  {
+    "chainId": 988,
+    "address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+    "name": "Bitcoin",
+    "symbol": "BTC.b",
+    "decimals": 8,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/26115/large/BTC.b.png?1772210755"
+  },
+  {
+    "chainId": 988,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "name": "Staked Frax Ether",
+    "symbol": "sfrxETH",
+    "decimals": 18,
+    "logoURI": "https://static.debank.com/image/eth_token/logo_url/0xac3e018457b222d93114458476f3e3416abbe38f/b0802881acff20fd906a2e189a4ea882.png"
+  },
+  {
+    "chainId": 988,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "name": "Frax Ether",
+    "symbol": "frxETH",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/28284/standard/frxETH_icon.png"
+  },
+  {
+    "chainId": 988,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "name": "Wrapped Frax",
+    "symbol": "WFRAX",
+    "decimals": 18,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/13423/large/FRAX_icon.png?1768982703"
+  },
+  {
+    "chainId": 988,
+    "address": "0x89FFDefA581a6CFBc25F3cBad661bFf1b21cD785",
+    "name": "sthUSD",
+    "symbol": "sthUSD",
+    "decimals": 18,
+    "logoURI": "https://coin-images.coingecko.com/coins/images/102172894/large/sthUSD_Logo.png?1776441288"
   }
 ]
