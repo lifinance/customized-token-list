@@ -26,7 +26,7 @@
     "url": "https://github.com/lifinance/customized-token-list/issues"
   },
   "homepage": "https://github.com/lifinance/customized-token-list#readme",
-  "packageManager": "pnpm@10.14.0",
+  "packageManager": "pnpm@12.26.0",
   "devDependencies": {
     "@lifi/types": "^18.15.0",
     "@types/lodash": "^4.17.20",
