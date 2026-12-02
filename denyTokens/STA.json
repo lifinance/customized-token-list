@@ -3,5 +3,10 @@
     "chainId": 988,
     "address": "0x0000000000000000000000000000000000001000",
     "reason": "gUSD as a gas token is deprecated"
+  },
+  {
+    "chainId": 988,
+    "address": "0x0000000000000000000000000000000000000000",
+    "reason": "GUSDT (gasUSDT) was Stable's old gas token and is deprecated. Stable team asked us to delist it (#lifi-stable, 2 Dec 2026). Native token is now USDT0."
   }
 ]

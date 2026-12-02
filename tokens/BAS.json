@@ -1990,5 +1990,29 @@
     "decimals": 8,
     "name": "Anthropic, PBC",
     "symbol": "ANTc"
+  },
+  {
+    "address": "0x98233f8449A07c98157CB68cf394a052a99a67F0",
+    "chainId": 8453,
+    "logoURI": "https://www.faractionradar.com/faro/faro-logo-256.png",
+    "decimals": 18,
+    "name": "Faro",
+    "symbol": "FARO"
+  },
+  {
+    "address": "0xf912a4A0c374a33f192d0657719cE107194573F1",
+    "chainId": 8453,
+    "logoURI": "https://hormuz.meme/token/hormuz-256.png",
+    "decimals": 18,
+    "name": "HORMUZ",
+    "symbol": "HORMUZ"
+  },
+  {
+    "address": "0xBf8E8f0e8866a7052F948C16508644347c57aba3",
+    "chainId": 8453,
+    "logoURI": "https://token-media.defined.fi/8453_0xbf8e8f0e8866a7052f948c16508644347c57aba3_large_36567c0184b3.png",
+    "decimals": 18,
+    "name": "aeon",
+    "symbol": "aeon"
   }
 ]
