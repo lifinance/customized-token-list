@@ -43,5 +43,10 @@
     "chainId": 1151111081099710,
     "address": "CP7QmFuZEzCuygHQQxMkmvKzxnkQS7sSvRdbhoGudBmH",
     "reason": "Impersonates USDG on Solana and does not let users swap out of the token"
+  },
+  {
+    "chainId": 1151111081099710,
+    "address": "88Hgjcyvztd9KvT5Y3xXoD2koBXhJrMx1itGNLEisp2g",
+    "reason": "Scam token impersonating USDC. Symbol ՍЅDC uses Armenian U+054D and Cyrillic U+0405 look-alike letters. Airdropped to victim wallets, then the active freeze authority (3r2PVP4eZyJaiCxooC8ygqgG89MG4SBEwSbPui1Ymp8E) freezes holder accounts after they swap in (honeypot)."
   }
 ]
