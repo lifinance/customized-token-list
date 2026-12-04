@@ -3766,5 +3766,13 @@
     "decimals": 9,
     "name": "Anthropic (Ondo Tokenized)",
     "logoURI": "https://cdn.ondo.finance/tokens/logos/anton_160x160.png"
+  },
+  {
+    "address": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+    "chainId": 1151111081099710,
+    "logoURI": "https://asset-metadata-service-production.s3.amazonaws.com/asset_icons/56fa8fb6aa2aa44a435e881f823e932229868fd41f8fcd7a5b5861de47fb685d.png",
+    "decimals": 9,
+    "name": "OnRe Tokenized Reinsurance",
+    "symbol": "ONyc"
   }
 ]
