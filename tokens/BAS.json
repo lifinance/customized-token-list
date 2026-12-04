@@ -2015,4 +2015,13 @@
     "name": "aeon",
     "symbol": "aeon"
   }
+,
+  {
+    "address": "0xFAECc885aB4A4604AC0d751bC911276D58276b44",
+    "chainId": 8453,
+    "logoURI": "https://poorboyai.com/api/storage/launchpad/pblp-token-image.png",
+    "decimals": 18,
+    "name": "PoorBoyAI",
+    "symbol": "PBLP"
+  }
 ]
