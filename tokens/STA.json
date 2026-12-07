@@ -5,7 +5,7 @@
     "name": "STABLE",
     "symbol": "STABLE",
     "decimals": 18,
-    "logoURI": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/tokens/stable.svg"
+    "logoURI": "https://coin-images.coingecko.com/coins/images/69242/large/stable-logotype-framed-square-light.png"
   },
   {
     "chainId": 988,

@@ -46,6 +46,11 @@
   },
   {
     "chainId": 1151111081099710,
+    "address": "8ru8EnAh6g8S2rQWji5xtvbGzh7p8v66hrtkAa85Cvxz",
+    "reason": "Fake USDC impersonating Circle USDC (name \"USDC Token\", symbol USDC). Not Circle's mint (EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v); fixed ~1B supply with renounced mint authority, priced at $1 only through a self-seeded Raydium pool against USDC."
+  },
+  {
+    "chainId": 1151111081099710,
     "address": "88Hgjcyvztd9KvT5Y3xXoD2koBXhJrMx1itGNLEisp2g",
     "reason": "Scam token impersonating USDC. Symbol ՍЅDC uses Armenian U+054D and Cyrillic U+0405 look-alike letters. Airdropped to victim wallets, then the active freeze authority (3r2PVP4eZyJaiCxooC8ygqgG89MG4SBEwSbPui1Ymp8E) freezes holder accounts after they swap in (honeypot)."
   }
