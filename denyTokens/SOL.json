@@ -58,5 +58,15 @@
     "chainId": 1151111081099710,
     "address": "9io91YQfnNwCM8joTwihSgK2ZmbL1fyiTQXo22bBDrSW",
     "reason": "Fake USDC impersonating Circle USDC (name \"USD Coin\", symbol USDC). Not Circle's mint (EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v); ~10T supply, mint and freeze authority renounced. Sold through a one-sided Orca Whirlpool (7rSyhRc7XPNiXiuukKEobfLvJxgKefscVckoNkx3CNYf) whose USDC was drained right after this buy. A Jumper user lost ~23,980 USDC on 5 Dec 2026."
+  },
+  {
+    "chainId": 1151111081099710,
+    "address": "6zQ8ZugWz5nq8XFB97bAznJwsiFtqW88fFJhzWYNo1X9",
+    "reason": "Fake USDC impersonating Circle USDC on Solana (name \"USD Coin\", symbol USDC). Not Circle's mint (EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v)."
+  },
+  {
+    "chainId": 1151111081099710,
+    "address": "9gmVeL4xcFN9u6N5KujSSHy8oD5nfxivffxqNJUBJjhx",
+    "reason": "Fake USDC impersonating Circle USDC on Solana (name \"FatCatBatRatWifHat\", symbol USDC). Not Circle's mint (EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v)."
   }
 ]
