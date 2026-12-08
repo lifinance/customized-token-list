@@ -39,7 +39,7 @@ describe('Token validation', () => {
   })
 
   describe('should validate all deny tokens', () => {
-    const allDenyTokens = reduceTokens('./denyTokens')
+    const allDenyTokens = reduceTokens<DenyToken>('./denyTokens')
     const denyTokenValidator = new Ajv().compile<DenyToken>(DenyTokenSchema)
 
     it.each(
@@ -53,7 +53,7 @@ describe('Token validation', () => {
       expect(denyTokenValidator(token)).toBeTruthy()
     })
 
-    it.each(tokensInEachFile('./denyTokens'))(
+    it.each(tokensInEachFile<DenyToken>('./denyTokens'))(
       'should have the same chainId in $fileName file',
       ({ contents }) => {
         const chainIds = contents.map((token: DenyToken) => token.chainId)
@@ -63,7 +63,7 @@ describe('Token validation', () => {
   })
 
   describe('should validate all approval reset tokens', () => {
-    const allApprovalResetTokens = reduceTokens('./approvalResetTokens')
+    const allApprovalResetTokens = reduceTokens<ApprovalResetToken>('./approvalResetTokens')
     const approvalResetTokenValidator = new Ajv().compile<ApprovalResetToken>(
       ApprovalResetTokenSchema
     )
@@ -78,7 +78,7 @@ describe('Token validation', () => {
       expect(approvalResetTokenValidator(token)).toBeTruthy()
     })
 
-    it.each(tokensInEachFile('./approvalResetTokens'))(
+    it.each(tokensInEachFile<ApprovalResetToken>('./approvalResetTokens'))(
       'should have the same chainId in $fileName file',
       ({ contents }) => {
         const chainIds = contents.map((token: ApprovalResetToken) => token.chainId)
