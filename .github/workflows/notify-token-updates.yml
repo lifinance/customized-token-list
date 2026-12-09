@@ -43,7 +43,7 @@ jobs:
           AFTER_SHA: ${{ github.sha }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_SERVER_URL: ${{ github.server_url }}
-        run: pnpm ts-node scripts/detect-token-updates.ts
+        run: pnpm typecheck && pnpm exec tsx scripts/detect-token-updates.ts
 
       - name: Post to Slack
         if: steps.detect.outputs.has_updates == 'true'
