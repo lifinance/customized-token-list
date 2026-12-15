@@ -5294,5 +5294,13 @@
     "decimals": 18,
     "name": "USD CoinVertible",
     "logoURI": "https://coin-images.coingecko.com/coins/images/69726/large/usd-coinvertible.png"
+  },
+  {
+    "address": "0x4242424228C275C5b44E24C53f081E9246025a2f",
+    "chainId": 1,
+    "symbol": "GEN",
+    "decimals": 18,
+    "name": "GenLayer",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42797.png"
   }
 ]

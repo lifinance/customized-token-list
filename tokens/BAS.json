@@ -2022,5 +2022,13 @@
     "decimals": 18,
     "name": "Gourdes",
     "symbol": "GOURDES"
+  },
+  {
+    "address": "0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9",
+    "chainId": 8453,
+    "symbol": "GEN",
+    "decimals": 18,
+    "name": "GenLayer",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42797.png"
   }
 ]
