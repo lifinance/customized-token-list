@@ -7,7 +7,8 @@ runs:
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
-        node-version: 26.15.0
+        node-version: "^26.15.1"
+        check-latest: true
 
     - name: Fix URLs in pnpm-lock.yaml
       shell: bash
