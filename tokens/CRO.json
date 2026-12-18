@@ -22,5 +22,21 @@
     "decimals": 18,
     "name": "Crotch",
     "symbol": "CROTCH"
+  },
+  {
+    "address": "0x025f1575908d85815198390B2e5366FE754F8207",
+    "chainId": 25,
+    "logoURI": "https://inoai.org/assets/brand/inoai/token-coin-ino-1024.png",
+    "decimals": 18,
+    "name": "InoAi",
+    "symbol": "INO"
+  },
+  {
+    "address": "0xe45Fe733bC8617FA6Dac8437Fc44B5ffFA949991",
+    "chainId": 25,
+    "logoURI": "https://xitcoin.com/assets/brand/xitcoin/token-coin-xtc-256.png",
+    "decimals": 18,
+    "name": "Xitcoin",
+    "symbol": "XTC"
   }
 ]
