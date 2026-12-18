@@ -3774,5 +3774,13 @@
     "decimals": 9,
     "name": "OnRe Tokenized Reinsurance",
     "symbol": "ONyc"
+  },
+  {
+    "address": "6HHzBVkxtoz86Bjy2duaUw77hVfJzQkuoLizWeEMBLEM",
+    "chainId": 1151111081099710,
+    "logoURI": "https://ipfs.filebase.io/ipfs/QmSvcBSJq5iKuceVoyzVCBR6zi6LS8F2KRSUTunh2U6AFM",
+    "decimals": 9,
+    "name": "Emblem Vault",
+    "symbol": "EMBLEM"
   }
 ]
