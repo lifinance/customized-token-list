@@ -2030,5 +2030,13 @@
     "decimals": 18,
     "name": "GenLayer",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42797.png"
+  },
+  {
+    "address": "0xdFaa88657046E7F5555336Ae6BfCee2E73fF952E",
+    "chainId": 8453,
+    "logoURI": "https://themoonpot.com/media/mpot-coin.feb3c8e7.png",
+    "decimals": 6,
+    "name": "Moonpot",
+    "symbol": "MPOT"
   }
 ]
