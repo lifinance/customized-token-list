@@ -294,5 +294,13 @@
     "decimals": 18,
     "name": "iShares 0-3 Month Treasury Bond ETF xStock",
     "symbol": "SGOVx"
+  },
+  {
+    "address": "0x412E2ec9C48bdb92D8D421FEc198099500226853",
+    "chainId": 196,
+    "logoURI": "https://static.r25.xyz/assets/icon/apt.svg",
+    "decimals": 18,
+    "name": "X Layer APT",
+    "symbol": "xAPT"
   }
 ]

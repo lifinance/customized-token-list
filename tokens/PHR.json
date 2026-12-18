@@ -22,5 +22,21 @@
     "decimals": 18,
     "name": "Staked Yuzu USD",
     "symbol": "syzUSD"
+  },
+  {
+    "address": "0x13282289b8B241Cf16eB5B8Bad401C7c2fdAb0F8",
+    "chainId": 1672,
+    "logoURI": "https://static.r25.xyz/assets/icon/apt.svg",
+    "decimals": 18,
+    "name": "Axil Pot",
+    "symbol": "APT"
+  },
+  {
+    "address": "0x6e5ed4252D47EF375C776CBb4c84967312aA2F32",
+    "chainId": 1672,
+    "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xdAC17F958D2ee523a2206206994597C13D831ec7/logo.png",
+    "decimals": 6,
+    "name": "Tether USD",
+    "symbol": "USDT"
   }
 ]
