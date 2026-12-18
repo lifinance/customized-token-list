@@ -1078,5 +1078,13 @@
     "decimals": 18,
     "name": "fly.ai",
     "symbol": "FLYAI"
+  },
+  {
+    "address": "0xF2883CC7F288d249Eb8D707592BF262bC823b67c",
+    "chainId": 4663,
+    "logoURI": "https://usecubs.com/icon-512.png",
+    "decimals": 18,
+    "name": "Cubs",
+    "symbol": "CUBS"
   }
 ]
