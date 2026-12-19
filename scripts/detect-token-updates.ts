@@ -185,9 +185,7 @@ const main = (): void => {
     return m
   }
 
-  // Order-insensitive set equality on the compared fields. Uses Map.forEach
-  // rather than `for...of` because the repo's tsconfig has no explicit target,
-  // and ts-node's default (ES5) silently breaks Map iteration via for-of.
+  // Order-insensitive set equality on the compared fields.
   const norm = (t: Token): string => JSON.stringify(COMPARED_FIELDS.map((f) => [f, t[f]]))
 
   for (const file of changed) {
