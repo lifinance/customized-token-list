@@ -12006,5 +12006,13 @@
     "decimals": 18,
     "name": "Apple xStock",
     "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/AAPLx.png"
+  },
+  {
+    "address": "0xB614b287dA2BD9574181cF9CCA8D049d26AF22d0",
+    "chainId": 143,
+    "logoURI": "https://gourdes.finance/m/dbc946e7cb9bb6f1d073f50b7648deaf.png",
+    "decimals": 18,
+    "name": "Gourdes",
+    "symbol": "GOURDES"
   }
 ]
