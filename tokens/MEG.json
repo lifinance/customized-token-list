@@ -46,5 +46,13 @@
     "symbol": "wiTRY",
     "decimals": 18,
     "logoURI": "https://assets.brix.money/itry/witry.svg"
+  },
+  {
+    "address": "0x68FE7f83Ba331e32d9fa3dEF98a5538176635339",
+    "chainId": 4326,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/0513441042e4e8ddb9c42d086de5db0f53607f0f/savusd.svg",
+    "decimals": 18,
+    "name": "Staked avUSD",
+    "symbol": "savUSD"
   }
 ]
