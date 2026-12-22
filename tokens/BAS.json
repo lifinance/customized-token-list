@@ -2062,5 +2062,13 @@
     "decimals": 18,
     "name": "Staked avUSD",
     "symbol": "savUSD"
+  },
+  {
+    "address": "0xb200000000000000000000BDCeec3CF133C1C250",
+    "chainId": 8453,
+    "logoURI": "https://quantl.click/quantl-512.png",
+    "decimals": 18,
+    "name": "quantL",
+    "symbol": "QUANTL"
   }
 ]
