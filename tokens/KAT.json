@@ -6,5 +6,13 @@
     "decimals": 18,
     "name": "Boardwalk",
     "symbol": "BMX"
+  },
+  {
+    "address": "0xb9827268eBCc4EA7b105cfC787A92c612629A3f1",
+    "chainId": 747474,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/0513441042e4e8ddb9c42d086de5db0f53607f0f/savusd.svg",
+    "decimals": 18,
+    "name": "Staked avUSD",
+    "symbol": "savUSD"
   }
 ]

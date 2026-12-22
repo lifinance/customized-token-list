@@ -86,5 +86,13 @@
     "decimals": 18,
     "name": "Yuzu Protection Pool",
     "symbol": "yzPP"
+  },
+  {
+    "address": "0xd84A49df125F6744018518117FE59A86D39eAE75",
+    "chainId": 1329,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/0513441042e4e8ddb9c42d086de5db0f53607f0f/savusd.svg",
+    "decimals": 18,
+    "name": "Staked avUSD",
+    "symbol": "savUSD"
   }
 ]

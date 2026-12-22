@@ -134,5 +134,77 @@
     "decimals": 18,
     "name": "Monerium GBPe",
     "symbol": "GBPe"
+  },
+  {
+    "address": "0x2D4C0d9742cd0F11b3627f103A3dDd9C8AE341b6",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/914c5402ae8542ddd0d10b54f5365e2995ee3d96/avbtc.svg",
+    "decimals": 18,
+    "name": "avBTC",
+    "symbol": "avBTC"
+  },
+  {
+    "address": "0x788002EBa02a9301008f03bf59c4B233E2272EB7",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/cbe9929ad41e91739133fd05723d00da3be13cda/avbtcx.svg",
+    "decimals": 18,
+    "name": "avBTC MAX",
+    "symbol": "avBTCx"
+  },
+  {
+    "address": "0x3449A9155Afc1Bab56A572FdfE22A3a2B803AaC4",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/bbb42708c127751d84b9a25f536271af27c2c2c8/aveth.svg",
+    "decimals": 18,
+    "name": "avETH",
+    "symbol": "avETH"
+  },
+  {
+    "address": "0x01C9ABFebCDcb53E72bF017Fc1D17F9DB38F722a",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/93bba46e1ae60c32ad8ab008b52460bc487efb24/avethx.svg",
+    "decimals": 18,
+    "name": "avETH MAX",
+    "symbol": "avETHx"
+  },
+  {
+    "address": "0x37c44fc08e403Efc0946C0623CB1164A52CE1576",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/b776c78fb0bf4e87403a317b66557b7c330408ec/avusd.svg",
+    "decimals": 18,
+    "name": "avUSD",
+    "symbol": "avUSD"
+  },
+  {
+    "address": "0xC37d32b09B0bB0aa9B2A70372d7Bc1216CB7D903",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/ee6ccbad0bf66ced4be0ee2394a49ede0fd077a0/avusdx.svg",
+    "decimals": 18,
+    "name": "avUSD MAX",
+    "symbol": "avUSDx"
+  },
+  {
+    "address": "0x45cF31aF4d67899674B50ab14093b55006fFf563",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/3534c73485a5a99e6d874bb87251ec2ade844dbf/savbtc.svg",
+    "decimals": 18,
+    "name": "Staked avBTC",
+    "symbol": "savBTC"
+  },
+  {
+    "address": "0xA0Fbf835fd24bD1aAFD39a0D4b1779B5B8329770",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/e840ac40bd2399a9496c76cb2ac1006308ca88fe/saveth.svg",
+    "decimals": 18,
+    "name": "Staked avETH",
+    "symbol": "savETH"
+  },
+  {
+    "address": "0x5C247948fD58Bb02B6c4678d9940F5e6B9af1127",
+    "chainId": 59144,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/0513441042e4e8ddb9c42d086de5db0f53607f0f/savusd.svg",
+    "decimals": 18,
+    "name": "Staked avUSD",
+    "symbol": "savUSD"
   }
 ]

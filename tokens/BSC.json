@@ -5214,5 +5214,21 @@
     "decimals": 18,
     "name": "Gourdes",
     "symbol": "GOURDES"
+  },
+  {
+    "address": "0x19452d507b2738aDB8942cD2b0d52BB519f1790a",
+    "chainId": 56,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/3534c73485a5a99e6d874bb87251ec2ade844dbf/savbtc.svg",
+    "decimals": 18,
+    "name": "Staked avBTC",
+    "symbol": "savBTC"
+  },
+  {
+    "address": "0x14063733875204b35D20D5Fc52C7B5569aD00335",
+    "chainId": 56,
+    "logoURI": "https://gist.githubusercontent.com/avantayman/ffdd45d78348813b78bba05cd7f9e528/raw/0513441042e4e8ddb9c42d086de5db0f53607f0f/savusd.svg",
+    "decimals": 18,
+    "name": "Staked avUSD",
+    "symbol": "savUSD"
   }
 ]
