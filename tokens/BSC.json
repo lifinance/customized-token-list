@@ -5230,5 +5230,13 @@
     "decimals": 18,
     "name": "Staked avUSD",
     "symbol": "savUSD"
+  },
+  {
+    "address": "0xA45D0f9337eF5539d77c41e968137C391d1d7704",
+    "chainId": 56,
+    "logoURI": "https://twlgf.com/wp-content/themes/twlgf-theme/assets/images/logo.png",
+    "decimals": 18,
+    "name": "TWLGF",
+    "symbol": "TWLGF"
   }
 ]
