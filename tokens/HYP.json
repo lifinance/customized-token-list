@@ -1686,5 +1686,13 @@
     "decimals": 18,
     "name": "Gourdes",
     "symbol": "GOURDES"
+  },
+  {
+    "address": "0x4F9E014f620D83b08342C8BDFf3043fb2220b727",
+    "chainId": 999,
+    "logoURI": "https://static.debank.com/image/eth_token/logo_url/0x067dd95a17f0aeb7b432819be44d878c0ea80a74/17876c9e797dd20473f1e7dad2749d0a.png",
+    "decimals": 18,
+    "name": "QONE",
+    "symbol": "QONE"
   }
 ]

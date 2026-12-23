@@ -5382,5 +5382,13 @@
     "decimals": 18,
     "name": "Staked avUSD",
     "symbol": "savUSD"
+  },
+  {
+    "address": "0x067dD95a17F0AeB7b432819be44D878c0Ea80A74",
+    "chainId": 1,
+    "logoURI": "https://static.debank.com/image/eth_token/logo_url/0x067dd95a17f0aeb7b432819be44d878c0ea80a74/17876c9e797dd20473f1e7dad2749d0a.png",
+    "decimals": 18,
+    "name": "QONE",
+    "symbol": "QONE"
   }
 ]
