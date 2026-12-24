@@ -27,7 +27,7 @@ pnpm test:affected    # fast loop; run the full `pnpm test` before pushing
 pnpm lint             # oxlint
 pnpm format:check     # oxfmt --check (CI runs this and lint)
 pnpm format           # oxfmt, writes
-pnpm validateImages   # ts-node test/validateImages.ts: fetches every logoURI
+pnpm validateImages   # type-checks the scripts, then fetches every logoURI
 ```
 
 CI (`lint.yml`, `validate.yml`) runs `format:check`, `lint` and `test` on every PR. `semantic-pr.yml` requires a conventional PR title.
