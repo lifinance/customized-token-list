@@ -2,11 +2,11 @@ import * as fs from 'fs'
 import _ from 'lodash'
 import { Token } from './type'
 
-export const tokensInEachFile = (path: string) => {
+export const tokensInEachFile = <T = Token>(path: string) => {
   try {
     return fs.readdirSync(path).map((fileName) => ({
       fileName,
-      contents: JSON.parse(fs.readFileSync(`${path}/${fileName}`, 'utf8')),
+      contents: JSON.parse(fs.readFileSync(`${path}/${fileName}`, 'utf8')) as T[],
     }))
   } catch (error) {
     console.log(`Error reading directory ${path}:`, error)
@@ -14,11 +14,8 @@ export const tokensInEachFile = (path: string) => {
   }
 }
 
-export const reduceTokens = (path: string) =>
-  tokensInEachFile(path).reduce(
-    (allTokens, { contents }) => [...allTokens, ...Object.values(contents)],
-    []
-  )
+export const reduceTokens = <T = Token>(path: string) =>
+  tokensInEachFile<T>(path).flatMap(({ contents }) => contents)
 
 /**
  * Check if the image url is valid using the header request with timeout
